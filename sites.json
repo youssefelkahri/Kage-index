@@ -371,6 +371,20 @@
    "works": 1544,
    "eps": 4777,
    "at": "2026-12-30"
+  },
+  "shooflive.watch": {
+   "base": "https:\/\/shooflive.vip",
+   "hosts": [
+    "shooflive.watch",
+    "shooflive.vip"
+   ],
+   "plugins": [
+    "MkShoofLive"
+   ],
+   "way": "video",
+   "works": 1631,
+   "eps": 10305,
+   "at": "2026-12-30"
   }
  }
 }
