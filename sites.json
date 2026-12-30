@@ -192,6 +192,20 @@
    "works": 55,
    "eps": 0,
    "at": "2026-12-30"
+  },
+  "n.elif.news": {
+   "base": "https:\/\/w.elif.news",
+   "hosts": [
+    "n.elif.news",
+    "w.elif.news"
+   ],
+   "plugins": [
+    "Elif"
+   ],
+   "way": "video",
+   "works": 2424,
+   "eps": 53880,
+   "at": "2026-12-30"
   }
  }
 }
