@@ -179,6 +179,19 @@
    "works": 110,
    "eps": 7018,
    "at": "2026-12-30"
+  },
+  "donghuarabic.com": {
+   "base": "https:\/\/www.donghuarabic.com",
+   "hosts": [
+    "donghuarabic.com"
+   ],
+   "plugins": [
+    "dungua"
+   ],
+   "way": "map",
+   "works": 55,
+   "eps": 0,
+   "at": "2026-12-30"
   }
  }
 }
