@@ -816,6 +816,19 @@
    "works": 837,
    "eps": 2,
    "at": "2026-12-30"
+  },
+  "blkom.com": {
+   "base": "https:\/\/blkom.com",
+   "hosts": [
+    "blkom.com"
+   ],
+   "plugins": [
+    "أنمي بالكوم (AnimeBlkom)"
+   ],
+   "way": "ext",
+   "works": 2957,
+   "eps": 6,
+   "at": "2026-12-30"
   }
  }
 }
