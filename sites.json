@@ -232,6 +232,19 @@
    "works": 3121,
    "eps": 0,
    "at": "2026-12-30"
+  },
+  "witanime.vip": {
+   "base": "https:\/\/witanime.vip",
+   "hosts": [
+    "witanime.vip"
+   ],
+   "plugins": [
+    "Kage anime"
+   ],
+   "way": "map",
+   "works": 3053,
+   "eps": 161,
+   "at": "2026-12-30"
   }
  }
 }
