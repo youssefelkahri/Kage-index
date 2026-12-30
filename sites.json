@@ -577,6 +577,21 @@
    "works": 1176,
    "eps": 0,
    "at": "2026-12-30"
+  },
+  "jet.animerco.org": {
+   "base": "https:\/\/jet.animerco.org",
+   "hosts": [
+    "jet.animerco.org",
+    "gat.animerco.org"
+   ],
+   "plugins": [
+    "أنيمركو (Animerco)",
+    "Animerco"
+   ],
+   "way": "map",
+   "works": 1181,
+   "eps": 18513,
+   "at": "2026-12-30"
   }
  }
 }
