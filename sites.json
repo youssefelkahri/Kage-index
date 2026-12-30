@@ -694,6 +694,21 @@
    "works": 13914,
    "eps": 2,
    "at": "2026-12-30"
+  },
+  "wecima.lifestyle": {
+   "base": "https:\/\/wecima.delivery",
+   "hosts": [
+    "wecima.lifestyle",
+    "wecima.delivery"
+   ],
+   "plugins": [
+    "WeCima",
+    "We Cima"
+   ],
+   "way": "ext",
+   "works": 6601,
+   "eps": 35037,
+   "at": "2026-12-30"
   }
  }
 }
