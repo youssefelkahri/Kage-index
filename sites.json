@@ -426,6 +426,20 @@
    "works": 1289,
    "eps": 0,
    "at": "2026-12-30"
+  },
+  "wyn.ahwaktv.net": {
+   "base": "https:\/\/ahwaktv.net",
+   "hosts": [
+    "wyn.ahwaktv.net",
+    "ahwaktv.net"
+   ],
+   "plugins": [
+    "أهواك"
+   ],
+   "way": "video",
+   "works": 18551,
+   "eps": 105654,
+   "at": "2026-12-30"
   }
  }
 }
