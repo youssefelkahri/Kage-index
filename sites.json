@@ -139,6 +139,20 @@
    "works": 4046,
    "eps": 94701,
    "at": "2026-12-30"
+  },
+  "cimacub.com": {
+   "base": "https:\/\/w.cimacub.com",
+   "hosts": [
+    "cimacub.com",
+    "w.cimacub.com"
+   ],
+   "plugins": [
+    "CimaClub"
+   ],
+   "way": "wp",
+   "works": 7262,
+   "eps": 14754,
+   "at": "2026-12-30"
   }
  }
 }
