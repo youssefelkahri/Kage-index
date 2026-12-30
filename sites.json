@@ -328,6 +328,22 @@
    "works": 9815,
    "eps": 39,
    "at": "2026-12-30"
+  },
+  "myseed.tv": {
+   "base": "https:\/\/myseed.sbs",
+   "hosts": [
+    "myseed.tv",
+    "myseed.sbs",
+    "m.myseed.tv"
+   ],
+   "plugins": [
+    "MkArabSeed",
+    "ماي سيد (MySeed)"
+   ],
+   "way": "wp",
+   "works": 27374,
+   "eps": 93949,
+   "at": "2026-12-30"
   }
  }
 }
