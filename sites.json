@@ -272,6 +272,20 @@
    "works": 207,
    "eps": 6942,
    "at": "2026-12-30"
+  },
+  "laroza1.skin": {
+   "base": "https:\/\/laroza-tv.space",
+   "hosts": [
+    "laroza1.skin",
+    "laroza-tv.space"
+   ],
+   "plugins": [
+    "LarozaTv"
+   ],
+   "way": "video",
+   "works": 5404,
+   "eps": 53107,
+   "at": "2026-12-30"
   }
  }
 }
