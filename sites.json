@@ -869,6 +869,19 @@
    "works": 26034,
    "eps": 2,
    "at": "2026-12-30"
+  },
+  "shahid4u.invalid": {
+   "base": "https:\/\/shiid4u.info",
+   "hosts": [
+    "shiid4u.info"
+   ],
+   "plugins": [
+    "شاهد فور يو (Shahid4u)"
+   ],
+   "way": "ext",
+   "works": 25954,
+   "eps": 222811,
+   "at": "2026-12-30"
   }
  }
 }
