@@ -723,6 +723,19 @@
    "works": 48,
    "eps": 23,
    "at": "2026-12-30"
+  },
+  "cartoony.net": {
+   "base": "https:\/\/cartoony.net",
+   "hosts": [
+    "cartoony.net"
+   ],
+   "plugins": [
+    "كرتوني (Cartoony)"
+   ],
+   "way": "ext",
+   "works": 724,
+   "eps": 0,
+   "at": "2026-12-30"
   }
  }
 }
