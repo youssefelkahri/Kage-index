@@ -551,6 +551,19 @@
    "works": 9262,
    "eps": 111800,
    "at": "2026-12-30"
+  },
+  "ttunflix.blogspot.com": {
+   "base": "https:\/\/ttunflix.blogspot.com",
+   "hosts": [
+    "ttunflix.blogspot.com"
+   ],
+   "plugins": [
+    "TuniflexBlog"
+   ],
+   "way": "map",
+   "works": 649,
+   "eps": 0,
+   "at": "2026-12-30"
   }
  }
 }
