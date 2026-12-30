@@ -483,19 +483,6 @@
    "eps": 22048,
    "at": "2026-12-30"
   },
-  "getkoora.quest": {
-   "base": "https:\/\/getkoora.quest",
-   "hosts": [
-    "getkoora.quest"
-   ],
-   "plugins": [
-    "Syrialive"
-   ],
-   "way": "wp",
-   "works": 27,
-   "eps": 0,
-   "at": "2026-12-30"
-  },
   "web8.topcinema.cam": {
    "base": "https:\/\/topcineema.info",
    "hosts": [
