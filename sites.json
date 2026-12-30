@@ -399,6 +399,20 @@
    "works": 30601,
    "eps": 223663,
    "at": "2026-12-30"
+  },
+  "ddramacafe-tv.rest": {
+   "base": "https:\/\/dramacafe-tv0.lat",
+   "hosts": [
+    "ddramacafe-tv.rest",
+    "dramacafe-tv0.lat"
+   ],
+   "plugins": [
+    "دراما كافيه"
+   ],
+   "way": "pages",
+   "works": 23347,
+   "eps": 205152,
+   "at": "2026-12-30"
   }
  }
 }
