@@ -777,6 +777,19 @@
    "works": 17374,
    "eps": 93475,
    "at": "2026-12-30"
+  },
+  "cima-cloud.com": {
+   "base": "https:\/\/www.cima-cloud.com",
+   "hosts": [
+    "cima-cloud.com"
+   ],
+   "plugins": [
+    "سيما كلاود (CimaCloud)"
+   ],
+   "way": "ext",
+   "works": 37974,
+   "eps": 5,
+   "at": "2026-12-30"
   }
  }
 }
