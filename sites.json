@@ -41,6 +41,19 @@
    "works": 25089,
    "eps": 53851,
    "at": "2026-12-30"
+  },
+  "apps-anime.com": {
+   "base": "https:\/\/apps-anime.com",
+   "hosts": [
+    "apps-anime.com"
+   ],
+   "plugins": [
+    "مسلسلات كرتون وأنمي (CartoonAnime)"
+   ],
+   "way": "pages",
+   "works": 5666,
+   "eps": 62,
+   "at": "2026-12-30"
   }
  }
 }
