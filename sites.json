@@ -894,6 +894,19 @@
    "works": 5179,
    "eps": 0,
    "at": "2026-12-30"
+  },
+  "firestore.googleapis.com": {
+   "base": "https:\/\/firestore.googleapis.com",
+   "hosts": [
+    "firestore.googleapis.com"
+   ],
+   "plugins": [
+    "أنمي ويتشر (Anime Witcher)"
+   ],
+   "way": "ext",
+   "works": 1664,
+   "eps": 1,
+   "at": "2026-12-30"
   }
  }
 }
