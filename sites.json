@@ -736,6 +736,19 @@
    "works": 724,
    "eps": 0,
    "at": "2026-12-30"
+  },
+  "dwapp.arabypros.com": {
+   "base": "https:\/\/dwapp.arabypros.com",
+   "hosts": [
+    "dwapp.arabypros.com"
+   ],
+   "plugins": [
+    "عالم الدراما (DramaWorld)"
+   ],
+   "way": "ext",
+   "works": 76,
+   "eps": 0,
+   "at": "2026-12-30"
   }
  }
 }
