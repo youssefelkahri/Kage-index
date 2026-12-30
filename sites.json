@@ -313,6 +313,21 @@
    "works": 6744,
    "eps": 61398,
    "at": "2026-12-30"
+  },
+  "anime3rb.com": {
+   "base": "https:\/\/anime3rb.com",
+   "hosts": [
+    "anime3rb.com"
+   ],
+   "plugins": [
+    "MkAnime3rb",
+    "Anime3rb",
+    "أنمي عرب (Anime3rb)"
+   ],
+   "way": "map",
+   "works": 9815,
+   "eps": 39,
+   "at": "2026-12-30"
   }
  }
 }
