@@ -219,6 +219,19 @@
    "works": 1111,
    "eps": 10547,
    "at": "2026-12-30"
+  },
+  "fullmatchshows.com": {
+   "base": "https:\/\/fullmatchshows.com",
+   "hosts": [
+    "fullmatchshows.com"
+   ],
+   "plugins": [
+    "FullMatchShows"
+   ],
+   "way": "wp",
+   "works": 3121,
+   "eps": 0,
+   "at": "2026-12-30"
   }
  }
 }
