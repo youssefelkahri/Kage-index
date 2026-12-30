@@ -881,6 +881,19 @@
    "works": 25954,
    "eps": 222811,
    "at": "2026-12-30"
+  },
+  "cimanow.invalid": {
+   "base": "https:\/\/cimanow.cc",
+   "hosts": [
+    "cimanow.cc"
+   ],
+   "plugins": [
+    "سيما ناو (CimaNow)"
+   ],
+   "way": "ext",
+   "works": 5179,
+   "eps": 0,
+   "at": "2026-12-30"
   }
  }
 }
