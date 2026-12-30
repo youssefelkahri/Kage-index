@@ -286,6 +286,19 @@
    "works": 5404,
    "eps": 53107,
    "at": "2026-12-30"
+  },
+  "lodynet.watch": {
+   "base": "https:\/\/lodynet.watch",
+   "hosts": [
+    "lodynet.watch"
+   ],
+   "plugins": [
+    "LodyNet"
+   ],
+   "way": "wp",
+   "works": 8486,
+   "eps": 130268,
+   "at": "2026-12-30"
   }
  }
 }
