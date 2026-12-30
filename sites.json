@@ -14,6 +14,19 @@
    "works": 12815,
    "eps": 68110,
    "at": "2026-12-30"
+  },
+  "akwam.ss": {
+   "base": "https:\/\/akwam.ss",
+   "hosts": [
+    "akwam.ss"
+   ],
+   "plugins": [
+    "Akwam"
+   ],
+   "way": "map",
+   "works": 22705,
+   "eps": 106647,
+   "at": "2026-12-30"
   }
  }
 }
