@@ -245,6 +245,20 @@
    "works": 3053,
    "eps": 161,
    "at": "2026-12-30"
+  },
+  "alooy.skin": {
+   "base": "https:\/\/aloooy.skin",
+   "hosts": [
+    "alooy.skin",
+    "aloooy.skin"
+   ],
+   "plugins": [
+    "Kage Arabic"
+   ],
+   "way": "wp",
+   "works": 1646,
+   "eps": 10093,
+   "at": "2026-12-30"
   }
  }
 }
