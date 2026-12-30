@@ -680,6 +680,20 @@
    "works": 3121,
    "eps": 0,
    "at": "2026-12-30"
+  },
+  "brightpebblenorthfield.shop": {
+   "base": "https:\/\/brightpebblenorthfield.shop",
+   "hosts": [
+    "brightpebblenorthfield.shop"
+   ],
+   "plugins": [
+    "OscarTv",
+    "Oscar TV"
+   ],
+   "way": "ext",
+   "works": 13914,
+   "eps": 2,
+   "at": "2026-12-30"
   }
  }
 }
