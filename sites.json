@@ -592,6 +592,19 @@
    "works": 1181,
    "eps": 18513,
    "at": "2026-12-30"
+  },
+  "tmovies.app": {
+   "base": "https:\/\/tmovies.app",
+   "hosts": [
+    "tmovies.app"
+   ],
+   "plugins": [
+    "تايم موفيز (TimeMovies)"
+   ],
+   "way": "map",
+   "works": 465,
+   "eps": 0,
+   "at": "2026-12-30"
   }
  }
 }
