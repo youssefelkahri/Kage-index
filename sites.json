@@ -564,6 +564,19 @@
    "works": 649,
    "eps": 0,
    "at": "2026-12-30"
+  },
+  "animezid.org": {
+   "base": "https:\/\/animezid.org",
+   "hosts": [
+    "animezid.org"
+   ],
+   "plugins": [
+    "انمي زد (Animezid)"
+   ],
+   "way": "map",
+   "works": 1176,
+   "eps": 0,
+   "at": "2026-12-30"
   }
  }
 }
