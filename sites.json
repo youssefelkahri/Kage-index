@@ -495,6 +495,19 @@
    "works": 5523,
    "eps": 60110,
    "at": "2026-12-30"
+  },
+  "anime-phoenix.com": {
+   "base": "https:\/\/anime-phoenix.com",
+   "hosts": [
+    "anime-phoenix.com"
+   ],
+   "plugins": [
+    "Anime-Phoenix"
+   ],
+   "way": "wp",
+   "works": 30,
+   "eps": 0,
+   "at": "2026-12-30"
   }
  }
 }
