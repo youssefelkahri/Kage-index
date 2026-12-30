@@ -762,6 +762,21 @@
    "works": 491,
    "eps": 0,
    "at": "2026-12-30"
+  },
+  "tuktukcinemas.com": {
+   "base": "https:\/\/tuktukcinemas.com",
+   "hosts": [
+    "tuktukcinemas.com",
+    "tuktukhd.com"
+   ],
+   "plugins": [
+    "توك توك سينما (TukTuk)",
+    "Tuktukcima"
+   ],
+   "way": "wp",
+   "works": 17374,
+   "eps": 93475,
+   "at": "2026-12-30"
   }
  }
 }
