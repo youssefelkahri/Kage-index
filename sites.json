@@ -125,6 +125,20 @@
    "works": 6333,
    "eps": 38453,
    "at": "2026-12-30"
+  },
+  "hd1.brstej.com": {
+   "base": "https:\/\/brstej.com",
+   "hosts": [
+    "hd1.brstej.com",
+    "brstej.com"
+   ],
+   "plugins": [
+    "Brstej"
+   ],
+   "way": "video",
+   "works": 4046,
+   "eps": 94701,
+   "at": "2026-12-30"
   }
  }
 }
