@@ -385,6 +385,20 @@
    "works": 1631,
    "eps": 10305,
    "at": "2026-12-30"
+  },
+  "shahheed4u.co": {
+   "base": "https:\/\/sheed4u.net",
+   "hosts": [
+    "shahheed4u.co",
+    "sheed4u.net"
+   ],
+   "plugins": [
+    "Shahid4u"
+   ],
+   "way": "map",
+   "works": 30601,
+   "eps": 223663,
+   "at": "2026-12-30"
   }
  }
 }
