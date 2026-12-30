@@ -508,6 +508,20 @@
    "works": 30,
    "eps": 0,
    "at": "2026-12-30"
+  },
+  "r.cimalight.co": {
+   "base": "https:\/\/e.cimalight.co",
+   "hosts": [
+    "r.cimalight.co",
+    "e.cimalight.co"
+   ],
+   "plugins": [
+    "Cimalight"
+   ],
+   "way": "video",
+   "works": 3489,
+   "eps": 22055,
+   "at": "2026-12-30"
   }
  }
 }
