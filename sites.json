@@ -522,6 +522,19 @@
    "works": 3489,
    "eps": 22055,
    "at": "2026-12-30"
+  },
+  "getkoora.quest": {
+   "base": "https:\/\/getkoora.quest",
+   "hosts": [
+    "getkoora.quest"
+   ],
+   "plugins": [
+    "Syrialive"
+   ],
+   "way": "wp",
+   "works": 27,
+   "eps": 0,
+   "at": "2026-12-30"
   }
  }
 }
