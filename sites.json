@@ -803,6 +803,19 @@
    "works": 8875,
    "eps": 4,
    "at": "2026-12-30"
+  },
+  "anime-rift.com": {
+   "base": "https:\/\/anime-rift.com",
+   "hosts": [
+    "anime-rift.com"
+   ],
+   "plugins": [
+    "أنمي رِفت (AnimeRift)"
+   ],
+   "way": "ext",
+   "works": 837,
+   "eps": 2,
+   "at": "2026-12-30"
   }
  }
 }
