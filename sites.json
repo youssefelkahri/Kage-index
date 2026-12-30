@@ -299,6 +299,20 @@
    "works": 8486,
    "eps": 130268,
    "at": "2026-12-30"
+  },
+  "5tv.rest": {
+   "base": "https:\/\/5tv.rest",
+   "hosts": [
+    "5tv.rest"
+   ],
+   "plugins": [
+    "Mk5TV",
+    "5TV"
+   ],
+   "way": "wp",
+   "works": 6744,
+   "eps": 61398,
+   "at": "2026-12-30"
   }
  }
 }
