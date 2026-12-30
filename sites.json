@@ -709,6 +709,20 @@
    "works": 6601,
    "eps": 35037,
    "at": "2026-12-30"
+  },
+  "witanime.site": {
+   "base": "https:\/\/witanime.site",
+   "hosts": [
+    "witanime.site"
+   ],
+   "plugins": [
+    "Witanime",
+    "WitAnime"
+   ],
+   "way": "ext",
+   "works": 48,
+   "eps": 23,
+   "at": "2026-12-30"
   }
  }
 }
