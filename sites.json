@@ -651,6 +651,21 @@
    "works": 457,
    "eps": 0,
    "at": "2026-12-30"
+  },
+  "mycima.recipes": {
+   "base": "https:\/\/mycima.business",
+   "hosts": [
+    "mycima.recipes",
+    "mycima.business"
+   ],
+   "plugins": [
+    "Mycima",
+    "MyCima"
+   ],
+   "way": "ext",
+   "works": 14162,
+   "eps": 10448,
+   "at": "2026-12-30"
   }
  }
 }
