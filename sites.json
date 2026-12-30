@@ -361,17 +361,18 @@
    "at": "2026-12-30"
   },
   "shahheed4u.co": {
-   "base": "https:\/\/sheed4u.net",
+   "base": "https:\/\/shahee4u.name",
    "hosts": [
     "shahheed4u.co",
-    "sheed4u.net"
+    "sheed4u.net",
+    "shahee4u.name"
    ],
    "plugins": [
     "Shahid4u"
    ],
    "way": "map",
-   "works": 27844,
-   "eps": 223049,
+   "works": 27807,
+   "eps": 223295,
    "at": "2026-12-30"
   },
   "ddramacafe-tv.rest": {
