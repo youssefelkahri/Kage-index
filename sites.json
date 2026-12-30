@@ -358,6 +358,19 @@
    "works": 26036,
    "eps": 7,
    "at": "2026-12-30"
+  },
+  "forja.ma": {
+   "base": "https:\/\/forja.ma",
+   "hosts": [
+    "forja.ma"
+   ],
+   "plugins": [
+    "MkForja"
+   ],
+   "way": "map",
+   "works": 1544,
+   "eps": 4777,
+   "at": "2026-12-30"
   }
  }
 }
