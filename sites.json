@@ -535,6 +535,22 @@
    "works": 27,
    "eps": 0,
    "at": "2026-12-30"
+  },
+  "web8.topcinema.cam": {
+   "base": "https:\/\/topcineema.info",
+   "hosts": [
+    "web8.topcinema.cam",
+    "topcineema.info",
+    "topcinema.io"
+   ],
+   "plugins": [
+    "TopCinema",
+    "توب سينما (TopCinema)"
+   ],
+   "way": "wp",
+   "works": 9262,
+   "eps": 111800,
+   "at": "2026-12-30"
   }
  }
 }
