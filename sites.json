@@ -621,6 +621,19 @@
    "works": 1576,
    "eps": 4862,
    "at": "2026-12-30"
+  },
+  "animewitcher.com": {
+   "base": "https:\/\/www.animewitcher.com",
+   "hosts": [
+    "animewitcher.com"
+   ],
+   "plugins": [
+    "AnimeWitcher"
+   ],
+   "way": "ext",
+   "works": 1473,
+   "eps": 3,
+   "at": "2026-12-30"
   }
  }
 }
