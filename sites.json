@@ -413,6 +413,19 @@
    "works": 23347,
    "eps": 205152,
    "at": "2026-12-30"
+  },
+  "stardima.app": {
+   "base": "https:\/\/stardima.app",
+   "hosts": [
+    "stardima.app"
+   ],
+   "plugins": [
+    "ستارديما (StarDima)"
+   ],
+   "way": "map",
+   "works": 1289,
+   "eps": 0,
+   "at": "2026-12-30"
   }
  }
 }
