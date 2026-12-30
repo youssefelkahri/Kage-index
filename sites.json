@@ -27,6 +27,20 @@
    "works": 22705,
    "eps": 106647,
    "at": "2026-12-30"
+  },
+  "moviz.land": {
+   "base": "https:\/\/movz.land",
+   "hosts": [
+    "moviz.land",
+    "movz.land"
+   ],
+   "plugins": [
+    "موفيزلاند"
+   ],
+   "way": "wp",
+   "works": 25089,
+   "eps": 53851,
+   "at": "2026-12-30"
   }
  }
 }
