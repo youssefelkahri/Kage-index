@@ -829,6 +829,20 @@
    "works": 2957,
    "eps": 6,
    "at": "2026-12-30"
+  },
+  "ffrrx-2000.github.io": {
+   "base": "https:\/\/ffrrx-2000.github.io",
+   "hosts": [
+    "ffrrx-2000.github.io"
+   ],
+   "plugins": [
+    "سينما بلس",
+    "Cinema Plus"
+   ],
+   "way": "ext",
+   "works": 628,
+   "eps": 0,
+   "at": "2026-12-30"
   }
  }
 }
