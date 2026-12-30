@@ -259,6 +259,19 @@
    "works": 1646,
    "eps": 10093,
    "at": "2026-12-30"
+  },
+  "krmzi.org": {
+   "base": "https:\/\/krmzi.org",
+   "hosts": [
+    "krmzi.org"
+   ],
+   "plugins": [
+    "Krmzy"
+   ],
+   "way": "map",
+   "works": 207,
+   "eps": 6942,
+   "at": "2026-12-30"
   }
  }
 }
