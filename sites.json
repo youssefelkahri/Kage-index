@@ -454,6 +454,19 @@
    "works": 3177,
    "eps": 3103,
    "at": "2026-12-30"
+  },
+  "almstba.tv": {
+   "base": "https:\/\/www.almstba.tv",
+   "hosts": [
+    "almstba.tv"
+   ],
+   "plugins": [
+    "المصطبة"
+   ],
+   "way": "video",
+   "works": 35,
+   "eps": 969,
+   "at": "2026-12-30"
   }
  }
 }
