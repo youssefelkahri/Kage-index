@@ -856,6 +856,19 @@
    "works": 1073,
    "eps": 16,
    "at": "2026-12-30"
+  },
+  "gateway.egywatch.live": {
+   "base": "https:\/\/gateway.egywatch.live",
+   "hosts": [
+    "gateway.egywatch.live"
+   ],
+   "plugins": [
+    "إيجي واتش (Egywatch)"
+   ],
+   "way": "map",
+   "works": 26034,
+   "eps": 2,
+   "at": "2026-12-30"
   }
  }
 }
