@@ -67,6 +67,20 @@
    "works": 28,
    "eps": 0,
    "at": "2026-12-30"
+  },
+  "vid.mycima.cc": {
+   "base": "https:\/\/www.mycima.cc",
+   "hosts": [
+    "vid.mycima.cc",
+    "mycima.cc"
+   ],
+   "plugins": [
+    "سيما وبس (Cimawbas)"
+   ],
+   "way": "video",
+   "works": 11913,
+   "eps": 32641,
+   "at": "2026-12-30"
   }
  }
 }
