@@ -634,6 +634,23 @@
    "works": 1473,
    "eps": 3,
    "at": "2026-12-30"
+  },
+  "web11118x.faselhdx.life": {
+   "base": "https:\/\/www.faselhd.cc",
+   "hosts": [
+    "web11118x.faselhdx.life",
+    "faselhd.cc",
+    "fasel-hd.co"
+   ],
+   "plugins": [
+    "Faselhd",
+    "فاصل إعلاني (FaselHD)",
+    "FASELHD"
+   ],
+   "way": "ext",
+   "works": 457,
+   "eps": 0,
+   "at": "2026-12-30"
   }
  }
 }
