@@ -843,6 +843,19 @@
    "works": 628,
    "eps": 0,
    "at": "2026-12-30"
+  },
+  "api3.aoneroom.com": {
+   "base": "https:\/\/api3.aoneroom.com",
+   "hosts": [
+    "api3.aoneroom.com"
+   ],
+   "plugins": [
+    "MkMovieBox"
+   ],
+   "way": "ext",
+   "works": 1073,
+   "eps": 16,
+   "at": "2026-12-30"
   }
  }
 }
