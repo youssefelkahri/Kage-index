@@ -111,6 +111,20 @@
    "works": 2633,
    "eps": 33243,
    "at": "2026-12-30"
+  },
+  "ww1.asia2tv.pw": {
+   "base": "https:\/\/ww2.asia2tv.pw",
+   "hosts": [
+    "ww1.asia2tv.pw",
+    "ww2.asia2tv.pw"
+   ],
+   "plugins": [
+    "Asia2tv 2"
+   ],
+   "way": "wp",
+   "works": 6333,
+   "eps": 38453,
+   "at": "2026-12-30"
   }
  }
 }
