@@ -605,6 +605,19 @@
    "works": 465,
    "eps": 0,
    "at": "2026-12-30"
+  },
+  "shahiid-anime.net": {
+   "base": "https:\/\/shahiid-anime.net",
+   "hosts": [
+    "shahiid-anime.net"
+   ],
+   "plugins": [
+    "شاهد أنمي (ShahiidAnime)"
+   ],
+   "way": "map",
+   "works": 4748,
+   "eps": 40808,
+   "at": "2026-12-30"
   }
  }
 }
