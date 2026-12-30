@@ -790,6 +790,19 @@
    "works": 37974,
    "eps": 5,
    "at": "2026-12-30"
+  },
+  "anime-day.com": {
+   "base": "https:\/\/www.anime-day.com",
+   "hosts": [
+    "anime-day.com"
+   ],
+   "plugins": [
+    "أنمي داي (AnimeDay)"
+   ],
+   "way": "ext",
+   "works": 8875,
+   "eps": 4,
+   "at": "2026-12-30"
   }
  }
 }
