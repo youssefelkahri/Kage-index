@@ -467,6 +467,20 @@
    "works": 35,
    "eps": 969,
    "at": "2026-12-30"
+  },
+  "carateen.tv": {
+   "base": "https:\/\/carateen.tv",
+   "hosts": [
+    "carateen.tv"
+   ],
+   "plugins": [
+    "MkCarateen",
+    "Carateen"
+   ],
+   "way": "map",
+   "works": 1,
+   "eps": 0,
+   "at": "2026-12-30"
   }
  }
 }
