@@ -153,6 +153,19 @@
    "works": 7262,
    "eps": 14754,
    "at": "2026-12-30"
+  },
+  "coflix.meme": {
+   "base": "https:\/\/coflix.meme",
+   "hosts": [
+    "coflix.meme"
+   ],
+   "plugins": [
+    "Coflix"
+   ],
+   "way": "wp",
+   "works": 15619,
+   "eps": 2,
+   "at": "2026-12-30"
   }
  }
 }
