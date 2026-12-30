@@ -1,0 +1,19 @@
+{
+ "v": 1,
+ "sites": {
+  "3esk.onl": {
+   "base": "https:\/\/3isko.com",
+   "hosts": [
+    "3esk.onl",
+    "3isko.com"
+   ],
+   "plugins": [
+    "3isk"
+   ],
+   "way": "map",
+   "works": 12815,
+   "eps": 68110,
+   "at": "2026-12-30"
+  }
+ }
+}
