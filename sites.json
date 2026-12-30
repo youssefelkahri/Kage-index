@@ -206,6 +206,19 @@
    "works": 2424,
    "eps": 53880,
    "at": "2026-12-30"
+  },
+  "qeseh.net": {
+   "base": "https:\/\/qeseh.net",
+   "hosts": [
+    "qeseh.net"
+   ],
+   "plugins": [
+    "Eshek"
+   ],
+   "way": "map",
+   "works": 1111,
+   "eps": 10547,
+   "at": "2026-12-30"
   }
  }
 }
