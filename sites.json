@@ -481,6 +481,20 @@
    "works": 1,
    "eps": 0,
    "at": "2026-12-30"
+  },
+  "cemafree.info": {
+   "base": "https:\/\/cimafree.ltd",
+   "hosts": [
+    "cemafree.info",
+    "cimafree.ltd"
+   ],
+   "plugins": [
+    "سيما فري"
+   ],
+   "way": "video",
+   "works": 5523,
+   "eps": 60110,
+   "at": "2026-12-30"
   }
  }
 }
