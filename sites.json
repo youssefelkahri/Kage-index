@@ -81,6 +81,20 @@
    "works": 11913,
    "eps": 32641,
    "at": "2026-12-30"
+  },
+  "sh4u.shop": {
+   "base": "https:\/\/sh4u.monster",
+   "hosts": [
+    "sh4u.shop",
+    "sh4u.monster"
+   ],
+   "plugins": [
+    "شاهد فور يو"
+   ],
+   "way": "video",
+   "works": 38798,
+   "eps": 140116,
+   "at": "2026-12-30"
   }
  }
 }
