@@ -552,6 +552,21 @@
    "works": 4748,
    "eps": 40808,
    "at": "2026-12-30"
+  },
+  "f.alooytv19.xyz": {
+   "base": "https:\/\/ilooytv.ink",
+   "hosts": [
+    "f.alooytv19.xyz",
+    "ilooytv.ink"
+   ],
+   "plugins": [
+    "MkAlooyTV",
+    "AlooyTv"
+   ],
+   "way": "ext",
+   "works": 1171,
+   "eps": 0,
+   "at": "2026-12-30"
   }
  }
 }
