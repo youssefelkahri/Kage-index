@@ -581,6 +581,19 @@
    "works": 36753,
    "eps": 5,
    "at": "2026-12-30"
+  },
+  "shoofmax.com": {
+   "base": "https:\/\/shoofmax.com",
+   "hosts": [
+    "shoofmax.com"
+   ],
+   "plugins": [
+    "شوف ماكس"
+   ],
+   "way": "ext",
+   "works": 159,
+   "eps": 0,
+   "at": "2026-12-30"
   }
  }
 }
