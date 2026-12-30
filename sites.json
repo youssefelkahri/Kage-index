@@ -749,6 +749,19 @@
    "works": 76,
    "eps": 0,
    "at": "2026-12-30"
+  },
+  "anslayer.com": {
+   "base": "https:\/\/anslayer.com",
+   "hosts": [
+    "anslayer.com"
+   ],
+   "plugins": [
+    "أنمي سلاير (AnimeSlayer)"
+   ],
+   "way": "ext",
+   "works": 491,
+   "eps": 0,
+   "at": "2026-12-30"
   }
  }
 }
