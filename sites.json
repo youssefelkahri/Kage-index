@@ -440,6 +440,20 @@
    "works": 18551,
    "eps": 105654,
    "at": "2026-12-30"
+  },
+  "aflaam.com": {
+   "base": "https:\/\/aflaam.com",
+   "hosts": [
+    "aflaam.com"
+   ],
+   "plugins": [
+    "أفلام",
+    "Aflaam"
+   ],
+   "way": "map",
+   "works": 3177,
+   "eps": 3103,
+   "at": "2026-12-30"
   }
  }
 }
