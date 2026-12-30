@@ -907,6 +907,21 @@
    "works": 1664,
    "eps": 1,
    "at": "2026-12-30"
+  },
+  "egydead.life": {
+   "base": "https:\/\/tv12.egydead.live",
+   "hosts": [
+    "egydead.life",
+    "tv12.egydead.live"
+   ],
+   "plugins": [
+    "Egydead",
+    "ايجي ديد"
+   ],
+   "way": "pages",
+   "works": 219,
+   "eps": 26,
+   "at": "2026-12-30"
   }
  }
 }
