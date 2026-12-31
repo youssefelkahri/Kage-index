@@ -717,12 +717,14 @@
     "witanime.site"
    ],
    "plugins": [
-    "ويت أنمي (WitAnime)"
+    "ويت أنمي (WitAnime)",
+    "Witanime",
+    "WitAnime"
    ],
    "way": "ext",
-   "works": 575,
+   "works": 576,
    "eps": 3,
-   "at": "2026-12-30"
+   "at": "2026-12-31"
   },
   "cartoony.net": {
    "base": "https:\/\/cartoony.net",
