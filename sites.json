@@ -376,10 +376,11 @@
    "at": "2026-12-31"
   },
   "ddramacafe-tv.rest": {
-   "base": "https:\/\/dramacafe-tv0.lat",
+   "base": "https:\/\/dramacafe-tv0.quest",
    "hosts": [
     "ddramacafe-tv.rest",
-    "dramacafe-tv0.lat"
+    "dramacafe-tv0.lat",
+    "dramacafe-tv0.quest"
    ],
    "plugins": [
     "دراما كافيه"
@@ -387,7 +388,7 @@
    "way": "pages",
    "works": 23351,
    "eps": 205167,
-   "at": "2026-12-30"
+   "at": "2026-12-31"
   },
   "stardima.app": {
    "base": "https:\/\/stardima.app",
