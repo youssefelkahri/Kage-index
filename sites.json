@@ -248,10 +248,11 @@
    "at": "2026-12-31"
   },
   "laroza1.skin": {
-   "base": "https:\/\/laroza-tv.space",
+   "base": "https:\/\/larozaa-tv.website",
    "hosts": [
     "laroza1.skin",
-    "laroza-tv.space"
+    "laroza-tv.space",
+    "larozaa-tv.website"
    ],
    "plugins": [
     "LarozaTv"
