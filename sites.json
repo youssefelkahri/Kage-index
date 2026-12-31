@@ -472,20 +472,21 @@
    "at": "2026-12-30"
   },
   "web8.topcinema.cam": {
-   "base": "https:\/\/topcineema.info",
+   "base": "https:\/\/topcineema.cc",
    "hosts": [
     "web8.topcinema.cam",
     "topcineema.info",
-    "topcinema.io"
+    "topcinema.io",
+    "topcineema.cc"
    ],
    "plugins": [
     "TopCinema",
     "توب سينما (TopCinema)"
    ],
    "way": "wp",
-   "works": 9267,
-   "eps": 111873,
-   "at": "2026-12-30"
+   "works": 9269,
+   "eps": 111888,
+   "at": "2026-12-31"
   },
   "ttunflix.blogspot.com": {
    "base": "https:\/\/ttunflix.blogspot.com",
