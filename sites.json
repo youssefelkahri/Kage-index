@@ -807,15 +807,17 @@
   "anime-rift.com": {
    "base": "https:\/\/anime-rift.com",
    "hosts": [
-    "anime-rift.com"
+    "anime-rift.com",
+    "gateway.kindlewick.xyz"
    ],
    "plugins": [
-    "أنمي رِفت (AnimeRift)"
+    "أنمي رِفت (AnimeRift)",
+    "AnimeRift"
    ],
    "way": "ext",
-   "works": 837,
+   "works": 838,
    "eps": 2,
-   "at": "2026-12-30"
+   "at": "2026-12-31"
   },
   "blkom.com": {
    "base": "https:\/\/blkom.com",
