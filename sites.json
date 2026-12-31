@@ -549,12 +549,13 @@
     "shahiid-anime.net"
    ],
    "plugins": [
-    "شاهد أنمي (ShahiidAnime)"
+    "شاهد أنمي (ShahiidAnime)",
+    "شاهد أنمي (Shahiid Anime)"
    ],
-   "way": "map",
-   "works": 3189,
+   "way": "ext",
+   "works": 3197,
    "eps": 40463,
-   "at": "2026-12-30"
+   "at": "2026-12-31"
   },
   "f.alooytv19.xyz": {
    "base": "https:\/\/ilooytv.ink",
