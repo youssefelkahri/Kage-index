@@ -380,18 +380,19 @@
    "at": "2027-01-01"
   },
   "ddramacafe-tv.rest": {
-   "base": "https:\/\/dramacafe-tv0.quest",
+   "base": "https:\/\/dramacafe-tv0.monster",
    "hosts": [
     "ddramacafe-tv.rest",
     "dramacafe-tv0.lat",
-    "dramacafe-tv0.quest"
+    "dramacafe-tv0.quest",
+    "dramacafe-tv0.monster"
    ],
    "plugins": [
     "دراما كافيه"
    ],
    "way": "pages",
-   "works": 23354,
-   "eps": 205182,
+   "works": 23360,
+   "eps": 205194,
    "at": "2027-01-01"
   },
   "stardima.app": {
