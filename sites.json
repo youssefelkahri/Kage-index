@@ -349,18 +349,19 @@
    "at": "2026-12-31"
   },
   "shooflive.watch": {
-   "base": "https:\/\/shooflive.vip",
+   "base": "https:\/\/shooflive.cloud",
    "hosts": [
     "shooflive.watch",
-    "shooflive.vip"
+    "shooflive.vip",
+    "shooflive.cloud"
    ],
    "plugins": [
     "MkShoofLive"
    ],
    "way": "video",
-   "works": 1638,
-   "eps": 10334,
-   "at": "2026-12-31"
+   "works": 1643,
+   "eps": 10355,
+   "at": "2027-01-01"
   },
   "shahheed4u.co": {
    "base": "https:\/\/shahee4u.name",
