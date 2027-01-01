@@ -902,9 +902,9 @@
     "سيما ناو (CimaNow)"
    ],
    "way": "ext",
-   "works": 5180,
+   "works": 5185,
    "eps": 0,
-   "at": "2026-12-31"
+   "at": "2027-01-01"
   },
   "firestore.googleapis.com": {
    "base": "https:\/\/firestore.googleapis.com",
