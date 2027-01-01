@@ -655,9 +655,9 @@
     "FASELHD"
    ],
    "way": "ext",
-   "works": 25178,
+   "works": 25095,
    "eps": 44813,
-   "at": "2026-12-31"
+   "at": "2027-01-01"
   },
   "mycima.recipes": {
    "base": "https:\/\/mycima.business",
