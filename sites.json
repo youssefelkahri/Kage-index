@@ -29,17 +29,18 @@
    "at": "2026-12-31"
   },
   "moviz.land": {
-   "base": "https:\/\/movz.land",
+   "base": "https:\/\/tv.movz.land",
    "hosts": [
     "moviz.land",
-    "movz.land"
+    "movz.land",
+    "tv.movz.land"
    ],
    "plugins": [
     "موفيزلاند"
    ],
    "way": "wp",
-   "works": 25098,
-   "eps": 53859,
+   "works": 25108,
+   "eps": 53887,
    "at": "2027-01-01"
   },
   "apps-anime.com": {
