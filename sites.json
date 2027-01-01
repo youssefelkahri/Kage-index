@@ -702,19 +702,20 @@
    "at": "2027-01-01"
   },
   "wecima.lifestyle": {
-   "base": "https:\/\/wecima.delivery",
+   "base": "https:\/\/wecima.xin",
    "hosts": [
     "wecima.lifestyle",
-    "wecima.delivery"
+    "wecima.delivery",
+    "wecima.xin"
    ],
    "plugins": [
     "WeCima",
     "We Cima"
    ],
    "way": "ext",
-   "works": 6610,
-   "eps": 34512,
-   "at": "2026-12-31"
+   "works": 6613,
+   "eps": 34521,
+   "at": "2027-01-01"
   },
   "witanime.site": {
    "base": "https:\/\/witanime.site",
