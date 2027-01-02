@@ -663,19 +663,20 @@
    "at": "2027-01-01"
   },
   "mycima.recipes": {
-   "base": "https:\/\/mycima.business",
+   "base": "https:\/\/mycima.wang",
    "hosts": [
     "mycima.recipes",
-    "mycima.business"
+    "mycima.business",
+    "mycima.wang"
    ],
    "plugins": [
     "Mycima",
     "MyCima"
    ],
    "way": "ext",
-   "works": 14192,
-   "eps": 10730,
-   "at": "2027-01-01"
+   "works": 14203,
+   "eps": 10799,
+   "at": "2027-01-02"
   },
   "brightpebblenorthfield.shop": {
    "base": "https:\/\/brightpebblenorthfield.shop",
